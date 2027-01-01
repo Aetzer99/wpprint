@@ -1,0 +1,20 @@
+wpprint — PDF Batch Printing for Linux
+Copyright © 2027 Wolfgang Probst
+Contact: https://github.com/Aetzer99/wpprint/issues
+SPDX-License-Identifier: GPL-3.0-only
+
+wpprint is free software. You can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 only.
+
+wpprint is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY, including the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+for more details.
+
+On Debian and Ubuntu the full license is available at
+/usr/share/common-licenses/GPL-3. The source distribution includes LICENSE.
+
+System libraries, printing services and translation catalogs are used
+at runtime and are not bundled. Their own licenses apply. See the
+copyright files in /usr/share/doc/ for the respective system packages.

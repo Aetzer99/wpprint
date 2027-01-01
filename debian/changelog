@@ -1,0 +1,5 @@
+wpprint (1.0.0) unstable; urgency=medium
+
+  * Initial package with German and English interface and Nautilus integration.
+
+ -- Wolfgang Probst <Aetzer99@users.noreply.github.com>  Fri, 01 Jan 2027 00:00:00 +0000

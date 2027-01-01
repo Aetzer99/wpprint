@@ -1,0 +1,17 @@
+Source: wpprint
+Section: utils
+Priority: optional
+Maintainer: Wolfgang Probst <Aetzer99@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: wpprint
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, python3-cups, nautilus (>= 1:43), python3-nautilus (>= 4.0)
+Description: PDF Batch Printing for Linux
+ Print local PDF files and PDFs from ZIP or TAR archives in natural order
+ from the Nautilus context menu. Select files and CUPS settings once and
+ submit separate jobs, optionally repeating the whole batch.
+ .
+ PDF-Stapeldruck für Linux

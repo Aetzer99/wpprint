@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.deb
+*.deb.sha256
+*.buildinfo
+*.changes
+/debian/.debhelper/
+/debian/wpprint/
+/debian/*.log
+/debian/*.substvars
+/debian/files

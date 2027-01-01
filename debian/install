@@ -1,0 +1,3 @@
+wpprint usr/bin
+src/*.py usr/share/wpprint
+nautilus/wpprint.py usr/share/nautilus-python/extensions
